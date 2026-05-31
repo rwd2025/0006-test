@@ -1,0 +1,10 @@
+{
+  "js_syntax_ok": true,
+  "stderr": "",
+  "files": [
+    "index.html",
+    "style.css",
+    "brain.js",
+    "README.txt"
+  ]
+}
